@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://logikosvision.com.br"><img src="assets/hero.svg" alt="LOGIKOS — Onde a lógica encontra a visão. Visão computacional industrial." width="100%"></a>
+<a href="https://logikosvision.com.br"><img src="assets/banner.svg" alt="LOGIKOS — Onde a lógica encontra a visão. Visão computacional industrial." width="100%"></a>
 
 <br>
 
@@ -54,7 +54,6 @@ open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 <img src="https://img.shields.io/badge/Supervision-14141C?style=for-the-badge" alt="Supervision">
 <img src="https://img.shields.io/badge/ByteTrack-14141C?style=for-the-badge" alt="ByteTrack">
 <img src="https://img.shields.io/badge/NumPy-14141C?style=for-the-badge&logo=numpy&logoColor=00E5FF" alt="NumPy">
-<br><br>
 
 <sub><code>VÍDEO & BORDA</code></sub><br>
 <img src="https://img.shields.io/badge/FFmpeg-14141C?style=for-the-badge&logo=ffmpeg&logoColor=00E5FF" alt="FFmpeg">
@@ -62,14 +61,12 @@ open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 <img src="https://img.shields.io/badge/HLS-14141C?style=for-the-badge" alt="HLS">
 <img src="https://img.shields.io/badge/MQTT-14141C?style=for-the-badge&logo=mqtt&logoColor=00E5FF" alt="MQTT">
 <img src="https://img.shields.io/badge/Gateways%20de%20borda-14141C?style=for-the-badge" alt="Gateways de borda">
-<br><br>
 
 <sub><code>IA & AGENTES</code></sub><br>
 <img src="https://img.shields.io/badge/Claude-14141C?style=for-the-badge&logo=claude&logoColor=00E5FF" alt="Claude">
 <img src="https://img.shields.io/badge/Anthropic%20API-14141C?style=for-the-badge&logo=anthropic&logoColor=00E5FF" alt="Anthropic API">
 <img src="https://img.shields.io/badge/MCP-14141C?style=for-the-badge&logo=modelcontextprotocol&logoColor=00E5FF" alt="MCP">
 <img src="https://img.shields.io/badge/Multi--agent-14141C?style=for-the-badge" alt="Multi-agent">
-<br><br>
 
 <sub><code>BACKEND & DADOS</code></sub><br>
 <img src="https://img.shields.io/badge/Python-14141C?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python">
@@ -81,7 +78,6 @@ open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 <img src="https://img.shields.io/badge/Redis-14141C?style=for-the-badge&logo=redis&logoColor=00E5FF" alt="Redis">
 <img src="https://img.shields.io/badge/Drizzle-14141C?style=for-the-badge&logo=drizzle&logoColor=00E5FF" alt="Drizzle">
 <img src="https://img.shields.io/badge/Celery-14141C?style=for-the-badge&logo=celery&logoColor=00E5FF" alt="Celery">
-<br><br>
 
 <sub><code>FRONT & 3D</code></sub><br>
 <img src="https://img.shields.io/badge/TypeScript-14141C?style=for-the-badge&logo=typescript&logoColor=00E5FF" alt="TypeScript">
@@ -92,7 +88,6 @@ open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 <img src="https://img.shields.io/badge/Tailwind-14141C?style=for-the-badge&logo=tailwindcss&logoColor=00E5FF" alt="Tailwind">
 <img src="https://img.shields.io/badge/Zod-14141C?style=for-the-badge&logo=zod&logoColor=00E5FF" alt="Zod">
 <img src="https://img.shields.io/badge/Three.js-14141C?style=for-the-badge&logo=threedotjs&logoColor=00E5FF" alt="Three.js">
-<br><br>
 
 <sub><code>INFRA & NUVEM</code></sub><br>
 <img src="https://img.shields.io/badge/Docker-14141C?style=for-the-badge&logo=docker&logoColor=00E5FF" alt="Docker">
@@ -103,7 +98,6 @@ open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 <img src="https://img.shields.io/badge/Tailscale-14141C?style=for-the-badge&logo=tailscale&logoColor=00E5FF" alt="Tailscale">
 <img src="https://img.shields.io/badge/GitHub%20Actions-14141C?style=for-the-badge&logo=githubactions&logoColor=00E5FF" alt="GitHub Actions">
 <img src="https://img.shields.io/badge/Playwright-14141C?style=for-the-badge" alt="Playwright">
-<br><br>
 
 </div>
 
