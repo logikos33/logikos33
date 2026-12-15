@@ -5,6 +5,7 @@
 <br>
 
 <a href="https://logikosvision.com.br"><img src="https://img.shields.io/badge/SITE-logikosvision.com.br-0A0A0F?style=for-the-badge&labelColor=14141C&color=0A0A0F" alt="Site"></a>
+<a href="https://www.linkedin.com/in/vitor-emanuel-76435b1b8/"><img src="https://img.shields.io/badge/LINKEDIN-vitor--emanuel-0A0A0F?style=for-the-badge&labelColor=14141C&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"></a>
 <img src="https://img.shields.io/badge/BASE-Indaial_·_SC-0A0A0F?style=for-the-badge&labelColor=14141C" alt="Indaial · SC">
 <img src="https://komarev.com/ghpvc/?username=logikos33&label=VIEWS&color=0A0A0F&style=for-the-badge" alt="Views">
 
