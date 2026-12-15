@@ -46,12 +46,13 @@ def svg(c):
     ativos = sum(1 for d in dias if d["contributionCount"])
     ultimo = next((d["date"] for d in reversed(dias) if d["contributionCount"]), "—")
     W, H, X0, Y0, S = 1280, 252, 40, 92, 15
+    PER = 5.0  # período da varredura, em loop
     cel = []
     for i, w in enumerate(semanas):
         col = "".join(f'<rect x="{X0+i*S}" y="{Y0+d_i*S}" width="12" height="12" rx="2" fill="{nivel(d["contributionCount"], topo)}"/>'
                       for d_i, d in enumerate(w["contributionDays"]))
         # varredura única em steps, coluna a coluna; termina em repouso
-        cel.append(f'<g class="c" style="animation-delay:{i*0.03:.2f}s">{col}</g>')
+        cel.append(f'<g class="c" style="animation-delay:{i*PER/len(semanas):.2f}s">{col}</g>')
     fim_x = X0 + len(semanas) * S
     fmt = lambda n: f"{n:,}".replace(",", ".")
     stats = [(fmt(cal["totalContributions"]), "contribuições"), (fmt(c["totalCommitContributions"]), "commits"),
@@ -59,19 +60,21 @@ def svg(c):
     st = "".join(f'<text x="{fim_x+60}" y="{Y0+10+k*30}" class="m n">{v}</text>'
                  f'<text x="{fim_x+170}" y="{Y0+10+k*30}" class="m l">{t}</text>' for k, (v, t) in enumerate(stats))
     css = fonte("JB", "jetbrains-mono.woff2") + fonte("IN", "inter.woff2") + f"""
-.m{{font-family:JB,monospace}} .n{{font-size:20px;fill:#F4F6F8;font-weight:500}} .l{{font-size:13px;fill:#8A8F98;letter-spacing:.06em}}
+.m{{font-family:JB,monospace}} .n{{font-size:22px;fill:#F4F6F8;font-weight:500}} .l{{font-size:13px;fill:#8A8F98;letter-spacing:.06em}}
 .t{{font-size:13px;letter-spacing:.14em;fill:#8A8F98}}
-.c{{animation:liga .3s steps(2) both}}
-.v{{animation:varre {len(semanas)*0.03:.2f}s steps({len(semanas)}) both}}
-@keyframes liga{{0%{{opacity:0}}100%{{opacity:1}}}}
-@keyframes varre{{0%{{transform:translateX(0);opacity:1}}99%{{opacity:1}}100%{{transform:translateX({len(semanas)*S}px);opacity:0}}}}
+.c{{animation:liga {PER}s steps(1) infinite}}
+.v{{animation:varre {PER}s steps({len(semanas)}) infinite}}
+.rec{{animation:rec 1.2s steps(1) infinite}}
+@keyframes liga{{0%{{opacity:.35}}3%,100%{{opacity:1}}}}
+@keyframes varre{{0%{{transform:translateX(0)}}100%{{transform:translateX({len(semanas)*S}px)}}}}
+@keyframes rec{{0%{{opacity:1}}50%{{opacity:0}}}}
 """
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
 <style>{css}</style>
 <rect width="{W}" height="{H}" rx="6" fill="#14141C"/>
 <rect width="64" height="3" fill="#00E5FF"/>
-<circle cx="46" cy="44" r="4" fill="#8A8F98"/>
-<text x="60" y="49" class="m t">STANDBY · CAM 02 · HISTÓRICO GIT · 12 MESES</text>
+<circle class="rec" cx="46" cy="44" r="4" fill="#00E5FF"/>
+<text x="60" y="49" class="m t">CAM 03 · STANDBY · HISTÓRICO GIT · 12 MESES</text>
 <text x="{W-40}" y="49" class="m t" text-anchor="end">ÚLTIMO SINAL {ultimo}</text>
 {"".join(cel)}
 <rect class="v" x="{X0-3}" y="{Y0-8}" width="2" height="{7*S+12}" fill="#00E5FF"/>
