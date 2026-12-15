@@ -29,8 +29,6 @@ principle: "Prova, não promete."
 open_to:   [ pilotos industriais, integradores de CFTV, parcerias ]
 ```
 
-<img src="assets/numeros.svg" alt="4 pilotos rodando · 60 câmeras acompanhadas · roda no CFTV que já existe · desde 2023" width="100%">
-
 ### `> o que eu faço`
 
 | 👁️ Visão computacional | ⚙️ Borda & nuvem | 🧩 Produto |
